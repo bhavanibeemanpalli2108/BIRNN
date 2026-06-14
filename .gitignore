@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+venv/
+
+artifacts/
+
+.ipynb_checkpoints/
+
+.streamlit/
+
+*.log
